@@ -1,25 +1,23 @@
 # User-Model
 ## Creating an instance of a user
-You can create the user by offering a database instance in the constructor or defining it afterwards
+You can create the user by offering user-properties and you should set the Database instance afterwards. For the Crud Operations it is not important to make an instance of the class, cause all CRUD-operations are defined static
 ### Version one (simplest)
-    $user = new User([DATABASE_INSTANCE]);
-### Version two ("complex")
-    $user = new User();
+    $user = new User([ID] = NULL,[USERNAME] = NULL,[PRENAME] = NULL,[NAME] = NULL,[PASSWORD] = NULL);
     $user->setDatabase([DATABASE INSTANCE);
 ## Adding a user
-    $user->addUser([USERNAME],[PASSWORD],[PRENAME],[NAME]);
+    User->addUser([USERNAME],[PASSWORD],[PRENAME],[NAME]);
 ## Selecting a user 
 It's possible to select a whole user-entity by user-id or username. Returns only a resultset at the moment.
 
-    $user->selectUserByName([USERNAME]);
-    $user->selectUserById([ID]);
+    User->selectUserByName([USERNAME]);
+    User->selectUserById([ID]);
 ## Deleting a user
-    $user->deleteUser([ID]);
+    User->deleteUser([ID]);
 ## Updating a user
 Each parameter unless the id is optional. If u don't need the first but the second or the third for example, then place empty string-containers as placeholders in the method-call
 
-    $user->updateUser([ID],[USERNAME],[PASSWORD],[PRENAME],[NAME]);
+    User->updateUser([ID],[USERNAME],[PASSWORD],[PRENAME],[NAME]);
 ## Verifing a user (Login)
 Returns a boolean
 
-    $user->verifyUser([USERNAME],[PASSWORD_CLEAR]);
+    User->verifyUser([USERNAME],[PASSWORD_CLEAR]);
