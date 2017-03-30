@@ -14,7 +14,7 @@ The query-patterns are the sql commands that you will use to create your prepare
 ### fails
 That you can easely change your error-messages, we recommend to use constances to define them.
 ### CRUD-operations
-So this is the core of the model; the communication with the database. We decided to define four Methods in each model (you can copy exactly this method-bins into your model):
+So this is the core of the model; the communication with the database. We decided to define four Methods in each model (you can copy exactly this method-bins into your model and use them. If you want an example I can really recommend to take a look at our [user-model](https://github.com/Emaro/Liberica/blob/master/mvc/model/User.php)):
 
     private static function modelSelect(Integer $whichSelectStatement) { 
            switch ($whichSelectStatement) { 
