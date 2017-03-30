@@ -14,7 +14,7 @@ The query-patterns are the sql commands that you will use to create your prepare
 ### fails
 That you can easely change your error-messages, we recommend to use constances to define them.
 ### CRUD-operations
-So this is the core of the model; the communication with the database. We decided to define four Methods in each model:
+So this is the core of the model; the communication with the database. We decided to define four Methods in each model (you can copy exactly this method-bin into your model):
 
     private static function modelSelect(Integer $whichSelectStatement) { 
            switch ($whichSelectStatement) { 
