@@ -19,7 +19,7 @@ So this is the core of the model; the communication with the database. We decide
     private static function modelSelect(Integer $whichSelectStatement) { 
            switch ($whichSelectStatement) { 
                 default: 
-                  $_GET['Fail'] = self::QUERY_FAIL; 
+                  self::fails = self::QUERY_FAIL; 
                   break; 
            } 
     }
@@ -27,7 +27,7 @@ So this is the core of the model; the communication with the database. We decide
     private static function modelInsert(Integer $whichInsertStatement) { 
            switch ($whichInsertStatement) { 
                 default: 
-                  $_GET['Fail'] = self::QUERY_FAIL; 
+                  self::fails = self::QUERY_FAIL; 
                   break; 
            } 
     }
@@ -35,7 +35,7 @@ So this is the core of the model; the communication with the database. We decide
     private static function modelUpdate(Integer $whichUpdateStatement) { 
            switch ($whichUpdateStatement) { 
                 default: 
-                  $_GET['Fail'] = self::QUERY_FAIL; 
+                  self::fails = self::QUERY_FAIL; 
                   break; 
            } 
     } 
@@ -43,7 +43,7 @@ So this is the core of the model; the communication with the database. We decide
     private static function modelDelete(Integer $whichDeleteStatement) { 
            switch ($whichDeleteStatement) { 
                 default: 
-                  $_GET['Fail'] = self::QUERY_FAIL; 
+                  self::fails = self::QUERY_FAIL; 
                   break; 
            } 
     }
