@@ -3,7 +3,7 @@
 You can create the user by offering user-properties and you should set the Database instance afterwards. For the Crud Operations it is not important to make an instance of the class, cause all CRUD-operations are defined static.
 ### Code-Example
     $user = new User([ID] = NULL,[EMAIL] = NULL,[PASSWORD] = NULL);
-    $user->setDatabase([DATABASE INSTANCE);
+    $user->setDatabase([DATABASE INSTANCE]);
 ## Adding a user
     User::addUser([USERNAME],[PASSWORD]);
 ## Selecting a user 
