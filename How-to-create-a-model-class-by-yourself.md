@@ -16,7 +16,7 @@ That you can easely change your error-messages, we recommend to use constances t
 ### CRUD-operations
 So this is the core of the model; the communication with the database. We decided to define four Methods in each model (you can copy exactly this method-bins into your model and use them. If you want an example I can really recommend to take a look at our [user-model](https://github.com/Emaro/Liberica/blob/master/mvc/model/User.php)):
 
-    private static function modelSelect(Integer $whichSelectStatement) { 
+    private static function modelSelect($whichSelectStatement) { 
            switch ($whichSelectStatement) { 
                 default: 
                   self::fails = self::QUERY_FAIL; 
@@ -24,7 +24,7 @@ So this is the core of the model; the communication with the database. We decide
            } 
     }
 
-    private static function modelInsert(Integer $whichInsertStatement) { 
+    private static function modelInsert($whichInsertStatement) { 
            switch ($whichInsertStatement) { 
                 default: 
                   self::fails = self::QUERY_FAIL; 
@@ -32,7 +32,7 @@ So this is the core of the model; the communication with the database. We decide
            } 
     }
 
-    private static function modelUpdate(Integer $whichUpdateStatement) { 
+    private static function modelUpdate($whichUpdateStatement) { 
            switch ($whichUpdateStatement) { 
                 default: 
                   self::fails = self::QUERY_FAIL; 
@@ -40,7 +40,7 @@ So this is the core of the model; the communication with the database. We decide
            } 
     } 
 
-    private static function modelDelete(Integer $whichDeleteStatement) { 
+    private static function modelDelete($whichDeleteStatement) { 
            switch ($whichDeleteStatement) { 
                 default: 
                   self::fails = self::QUERY_FAIL; 
